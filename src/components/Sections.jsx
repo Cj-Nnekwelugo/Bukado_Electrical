@@ -128,7 +128,7 @@ export function Contact({ enquiry }) {
 export function Footer() {
   return <footer className="border-t border-white/10 bg-[#111111] text-white">
     <div className={container + ' flex flex-col gap-4 py-7 sm:flex-row sm:items-center sm:justify-between'}>
-      <Brand /><p className="text-sm text-white/65">© {new Date().getFullYear()} Bukado  Automobile Electrical. All rights reserved. Designed by <motion.a whileHover={hoverLift} whileTap={tapPress} href="https://portfolio-sigma-bay-48.vercel.app/" target="_blank" rel="noopener noreferrer" className="hover:underline text-white hover:text-red-100 ">CJ</motion.a>.</p>
+      <Brand /><p className="text-sm text-white/65">© {new Date().getFullYear()} Bukado  Automobile Electrical. All rights reserved. Designed by <motion.a whileHover={hoverLift} whileTap={tapPress} href="https://cjnnekwelugo.vercel.app/" target="_blank" rel="noopener noreferrer" className="hover:underline text-white hover:text-red-100 ">CJ</motion.a>.</p>
       <motion.a whileHover={hoverLift} whileTap={tapPress} href="#top" className="text-sm font-semibold hover:underline">Back to top ↑</motion.a>
     </div>
   </footer>;
